@@ -39,3 +39,17 @@ Code cells from the COSE202 Intro to AI lecture slides (Foreign Trade University
 | Scaled dot-product attention | [Open in Colab](https://colab.research.google.com/github/FTULABS/SlideAI/blob/main/notebooks/L10/31_Scaled_dot_product_attention.ipynb) |
 | A Transformer encoder block | [Open in Colab](https://colab.research.google.com/github/FTULABS/SlideAI/blob/main/notebooks/L10/32_A_Transformer_encoder_block.ipynb) |
 | Fraud net in NumPy | [Open in Colab](https://colab.research.google.com/github/FTULABS/SlideAI/blob/main/notebooks/L10/33_Fraud_net_in_NumPy.ipynb) |
+
+## L12 Large Language Models
+
+| Topic | Run |
+|---|---|
+| Bigram model: count, then multiply | [Open in Colab](https://colab.research.google.com/github/FTULABS/SlideAI/blob/main/notebooks/L12/01_Bigram_model_count_then_multiply.ipynb) |
+| Perplexity from the model's probabilities | [Open in Colab](https://colab.research.google.com/github/FTULABS/SlideAI/blob/main/notebooks/L12/02_Perplexity_from_the_model_s_probabilities.ipynb) |
+| One BPE merge | [Open in Colab](https://colab.research.google.com/github/FTULABS/SlideAI/blob/main/notebooks/L12/03_One_BPE_merge.ipynb) |
+| Cosine similarity and word arithmetic | [Open in Colab](https://colab.research.google.com/github/FTULABS/SlideAI/blob/main/notebooks/L12/04_Cosine_similarity_and_word_arithmetic.ipynb) |
+| Scaled dot-product attention | [Open in Colab](https://colab.research.google.com/github/FTULABS/SlideAI/blob/main/notebooks/L12/05_Scaled_dot_product_attention.ipynb) |
+| Multi-head attention with a causal mask | [Open in Colab](https://colab.research.google.com/github/FTULABS/SlideAI/blob/main/notebooks/L12/06_Multi_head_attention_with_a_causal_mask.ipynb) |
+| One Transformer block | [Open in Colab](https://colab.research.google.com/github/FTULABS/SlideAI/blob/main/notebooks/L12/07_One_Transformer_block.ipynb) |
+| Temperature, top-p and the generation loop | [Open in Colab](https://colab.research.google.com/github/FTULABS/SlideAI/blob/main/notebooks/L12/08_Temperature_top_p_and_the_generation_loop.ipynb) |
+| RAG retrieval: top-k chunks by cosine | [Open in Colab](https://colab.research.google.com/github/FTULABS/SlideAI/blob/main/notebooks/L12/09_RAG_retrieval_top_k_chunks_by_cosine.ipynb) |
